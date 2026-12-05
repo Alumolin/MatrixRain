@@ -1,0 +1,5 @@
+/build/
+*.exe
+*.scr
+*.obj
+*.res

@@ -1,0 +1,6 @@
+#ifndef MATRIXRAIN_RESOURCE_H
+#define MATRIXRAIN_RESOURCE_H
+#define IDD_OPTIONS 101
+#define IDC_SPEED   1001
+#define IDC_DENSITY 1002
+#endif
